@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...BLOG_POSTS.map((post) => ({
       url: `${SEO_ORIGIN}/insights/${post.slug}`,
       lastModified: new Date(post.modifiedDate ?? post.date),
+      images: [`${SEO_ORIGIN}${post.image}`],
     })),
   ];
 }

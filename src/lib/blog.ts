@@ -13,7 +13,11 @@ export type BlogSection = {
 export type BlogPost = {
   slug: string;
   title: string;
+  /** Search-result title when it should differ from the editorial headline. */
+  seoTitle?: string;
   excerpt: string;
+  /** Search and social description; defaults to the visible excerpt. */
+  metaDescription?: string;
   /** ISO date - formatted for display at render time. */
   date: string;
   /** ISO date for substantial revisions; defaults to the publication date. */
@@ -35,6 +39,89 @@ export type BlogGridItem = Pick<
 };
 
 const APPROVED_INSIGHTS: BlogPost[] = [
+  {
+    slug: "how-joint-venture-real-estate-works-nigeria",
+    title: "How a Joint Venture in Real Estate Works",
+    seoTitle: "How a Joint Venture in Real Estate Works in Nigeria",
+    excerpt:
+      "If you own land in Abuja and you're deciding whether to sell it, hold it or build on it, a joint venture is worth considering instead.",
+    metaDescription:
+      "How a joint venture in real estate works in Nigeria: what the landowner and developer each bring, how sharing works, and what to agree before you sign.",
+    date: "2026-12-03",
+    image: "/images/approach-hero-midtown.webp",
+    imageAlt:
+      "Architectural visualisation of contemporary terrace homes in Abuja",
+    cta: {
+      label: "Discuss a land partnership with Criterion Homes",
+      href: "/contact",
+    },
+    body: [
+      {
+        heading: "",
+        paragraphs: [
+          "Most people who own a plot in Abuja have thought about what to do with it at some point. You can sell it, or you can keep it and wait for its value to go up. There's also a third option more landowners are looking at: a joint venture with a developer, where your land becomes homes and you keep a share of what gets built. Here's how a joint venture in real estate works in Nigeria, and what to look for before you agree to one.",
+        ],
+      },
+      {
+        heading: "What a joint venture in real estate is",
+        paragraphs: [
+          "In a land joint venture, you bring the land and the developer brings almost everything else: the design, the approvals, the money for construction, the build itself and the sale of the homes. When the homes are finished, the value is shared the way you both agreed at the start. That could mean some of the finished homes become yours, you receive a share of the sales, or a mix of both.",
+          "The most common splits you'll see in Nigeria are 60% to the developer and 40% to the landowner, or 50:50. Some deals share named homes instead, for example four of the ten finished flats go to the landowner. The right split depends on where the land is, how big it is, the title it holds and how much the developer has to put in to build on it.",
+        ],
+      },
+      {
+        heading: "Why landowners choose it",
+        paragraphs: [
+          "The biggest reason is that you get more from land you already own, without selling it and without finding the money to build yourself. A plot that has been sitting empty turns into homes that people want to live in, and you share in the value of the finished development, which is usually far more than the value of the bare land.",
+          "It also means the hard parts of building sit with a team that does it every day. You stay involved in the decisions that matter to you, and the developer handles the rest.",
+        ],
+      },
+      {
+        heading: "What to agree before you sign",
+        paragraphs: [
+          "A good joint venture is clear from the first conversation. Before you sign anything, make sure the agreement covers:",
+        ],
+        items: [
+          "What each side brings, including who pays for design, approvals and construction",
+          "How the finished homes or the money from sales will be shared, and when",
+          "The timeline, broken into milestones for each part of the build",
+          "How and how often you'll get updates while the work goes on",
+          "What happens if the timeline changes",
+          "Where the title documents sit during the project and after it",
+        ],
+      },
+      {
+        heading: "",
+        paragraphs: [
+          "Ask your own lawyer to review the agreement and the title documents. It's a normal part of the process, and any serious developer will expect it.",
+        ],
+      },
+      {
+        heading: "How to choose the right developer",
+        paragraphs: [
+          "The developer you choose will be building on your land for the next year or more, so it's worth taking your time. Ask to see homes they have finished or have under construction, and visit the sites yourself rather than relying on renders. Ask how they report progress and whether their buyers get dated updates. Confirm the company is registered with the Corporate Affairs Commission.",
+          "It also helps to ask how they decide what to build. Homes that suit the area and the people who want to live there are what make a development sell, and that is what makes your share worth more.",
+        ],
+      },
+      {
+        heading: "What makes land a good fit",
+        paragraphs: [
+          "Not every plot suits every kind of development. A developer will usually look at the location, the size and shape of the land, its title, road access and what buyers in that area are looking for. Land in an established district, with good roads and everyday services close by, is often a strong fit for a small development of quality homes.",
+        ],
+      },
+      {
+        heading: "Building with Criterion Homes",
+        paragraphs: [
+          "Criterion Homes builds quality homes in established parts of Abuja. The Urban Nest in Wuse Zone 7 is sold out. At The Midtown Terraces in Gwarinpa, the foundation and both floor slabs are complete, and roofing and plastering are under way. Every completed construction milestone is recorded with photos, and buyers pay through Build As You Pay, so each payment follows work that is already done. We bring the same care and openness to working with landowners.",
+          "If you own land in a prime part of Abuja, such as Maitama, Wuse or Asokoro, we'd like to hear about it.",
+        ],
+        paragraphLink: {
+          label: "The Midtown Terraces",
+          href: "/projects/midtown-terraces",
+        },
+      },
+    ],
+  },
   {
     "slug": "build-as-you-pay-explained",
     "title": "Build As You Pay: How Criterion Homes' Milestone Payments Work",

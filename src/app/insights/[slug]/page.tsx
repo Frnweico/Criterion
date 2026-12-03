@@ -32,8 +32,8 @@ export async function generateMetadata({
 
   return articleMetadata(
     `/insights/${slug}`,
-    post.title,
-    post.excerpt,
+    post.seoTitle ?? post.title,
+    post.metaDescription ?? post.excerpt,
     post.image,
     post.date,
     post.modifiedDate ?? post.date,
@@ -67,7 +67,7 @@ export default async function InsightPostPage({
             articleJsonLd(
               `/insights/${slug}`,
               post.title,
-              post.excerpt,
+              post.metaDescription ?? post.excerpt,
               post.image,
               post.date,
               post.modifiedDate ?? post.date,
@@ -112,8 +112,8 @@ export default async function InsightPostPage({
 
           <div className={styles.body}>
             <p className={styles.standfirst}>{post.excerpt}</p>
-            {post.body.map((section) => (
-              <section key={section.heading}>
+            {post.body.map((section, sectionIndex) => (
+              <section key={`${section.heading}-${sectionIndex}`}>
                 {section.image && section.imageAlt && section.imageBeforeHeading ? (
                   <figure className={styles.sectionFigure}>
                     <div className={styles.sectionImageWrap}>
