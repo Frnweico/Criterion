@@ -1,0 +1,124 @@
+name: Publish approved insights
+
+on:
+  workflow_dispatch:
+    inputs:
+      article_id:
+        description: Optional queue article_id to process
+        required: false
+        type: string
+      publish_to_main:
+        description: Publish eligible content to main (approval gate still applies)
+        required: true
+        default: false
+        type: boolean
+  # The schedule is intentionally disabled until the owner approves production rollout.
+  # schedule:
+  #   - cron: "0 7 * * *" # 08:00 Africa/Lagos
+
+permissions:
+  contents: write
+
+concurrency:
+  group: criterion-homes-insights-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      PUBLISHING_QUEUE_SHEET_ID: ${{ secrets.PUBLISHING_QUEUE_SHEET_ID }}
+      PUBLISHING_QUEUE_TAB: ${{ secrets.PUBLISHING_QUEUE_TAB }}
+      ENABLE_PRODUCTION_PUBLISHING: ${{ vars.ENABLE_PRODUCTION_PUBLISHING }}
+      PUBLISHING_MANIFEST_PATH: ${{ runner.temp }}/criterion-publishing-run.json
+
+    steps:
+      - name: Check out the requested revision
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test controlled publishing and refusal cases
+        run: npm run test:publishing
+
+      - name: Select safe run mode
+        id: mode
+        shell: bash
+        run: |
+          mode=dry-run
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.publish_to_main }}" == "true" ]]; then
+            if [[ "${GITHUB_REF_NAME}" != "main" ]]; then
+              echo "Production publishing can run only from main." >&2
+              exit 1
+            fi
+            if [[ "${ENABLE_PRODUCTION_PUBLISHING}" != "true" ]]; then
+              echo "Production publishing is disabled until owner approval." >&2
+              exit 1
+            fi
+            mode=publish
+          fi
+          echo "mode=${mode}" >> "${GITHUB_OUTPUT}"
+
+      - name: Prepare eligible queue articles
+        run: >-
+          node scripts/publishing/prepare-publication.mjs
+          --mode=${{ steps.mode.outputs.mode }}
+          --article-id=${{ inputs.article_id }}
+
+      - name: Lint publishing changes
+        run: npm run lint:publishing
+
+      - name: Build the production site
+        run: npm run build
+
+      - name: Show dry-run changes
+        if: steps.mode.outputs.mode == 'dry-run'
+        run: git diff --stat && git diff --check
+
+      - name: Commit approved articles
+        id: commit
+        if: steps.mode.outputs.mode == 'publish'
+        shell: bash
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "${GITHUB_OUTPUT}"
+            exit 0
+          fi
+          git diff --check
+          git config user.name "criterion-publishing-bot"
+          git config user.email "criterion-publishing-bot@users.noreply.github.com"
+          git add src/lib/blog.ts public/images/insights
+          git commit -m "Publish approved Criterion Homes insight"
+          git push origin HEAD:main
+          echo "changed=true" >> "${GITHUB_OUTPUT}"
+          echo "sha=$(git rev-parse HEAD)" >> "${GITHUB_OUTPUT}"
+
+      - name: Verify Netlify deployment and update queue
+        if: steps.mode.outputs.mode == 'publish' && steps.commit.outputs.changed == 'true'
+        run: >-
+          node scripts/publishing/verify-live.mjs
+          --manifest=${PUBLISHING_MANIFEST_PATH}
+          --commit=${{ steps.commit.outputs.sha }}
+          --write-back
+
+      - name: Mark prepared rows failed when the run fails
+        if: failure() && steps.mode.outputs.mode == 'publish'
+        shell: bash
+        run: |
+          if [[ -f "${PUBLISHING_MANIFEST_PATH}" ]]; then
+            node scripts/publishing/update-queue.mjs \
+              --manifest="${PUBLISHING_MANIFEST_PATH}" \
+              --status=Failed \
+              --error="GitHub Actions run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID} failed before live verification completed."
+          fi

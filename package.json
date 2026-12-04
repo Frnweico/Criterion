@@ -6,14 +6,18 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "lint:publishing": "eslint scripts/publishing src/lib/blog.ts",
+    "test:publishing": "node --test scripts/publishing/__tests__/*.test.mjs",
+    "test:publishing:build": "node scripts/publishing/test-controlled-build.mjs"
   },
   "dependencies": {
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
     "next": "16.3.0",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "sharp": "^0.35.3"
   },
   "devDependencies": {
     "@types/node": "^20",
