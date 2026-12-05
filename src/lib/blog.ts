@@ -123,6 +123,449 @@ const APPROVED_INSIGHTS: BlogPost[] = [
     ],
   },
   {
+    slug: "what-is-a-terrace-duplex",
+    title: "What Is a Terrace Duplex? A Simple Guide for Buyers in Abuja",
+    seoTitle: "What Is a Terrace Duplex? Meaning, Layout and What to Check",
+    excerpt:
+      "Terrace duplexes are one of the most common homes in new Abuja estates. Here's what the term means and what to look for when you buy one.",
+    metaDescription:
+      "What a terrace duplex is in Nigeria, what one looks like inside, how end and middle units differ, and what to check before you buy one in Abuja.",
+    date: "2026-11-10",
+    image: "/images/insights/what-is-a-terrace-duplex.webp",
+    imageAlt:
+      "AI-generated editorial image of contemporary terrace duplexes in a leafy Abuja neighbourhood",
+    cta: {
+      label: "Explore The Midtown Terraces",
+      href: "/projects/midtown-terraces",
+    },
+    body: [
+      {
+        heading: "",
+        paragraphs: [
+          "If you've looked at homes for sale in Abuja, you've probably seen \"terrace duplex\" on a lot of listings. A terrace duplex gives you the space and layout of a family house, usually inside a gated estate, without needing a large plot of your own. Here's what it actually is, and what to check before you buy one.",
+        ],
+      },
+      {
+        heading: "What a terrace duplex is",
+        paragraphs: [
+          "A terrace duplex is a house on two or more floors that sits in a row of joined houses. Each home shares a wall with the house on either side, and the homes at each end of the row share only one wall.",
+          "Even though the houses are joined, each one is a complete home for one household. It has its own front door, its own staircase, its own kitchen and its own bedrooms. You don't share any rooms with your neighbours, only the walls between you.",
+        ],
+      },
+      {
+        heading: "What one looks like inside",
+        paragraphs: [
+          "Most terrace duplexes follow the usual Nigerian duplex layout. The living room, dining area, kitchen and a guest toilet are on the ground floor, and the bedrooms are upstairs. Many newer terrace duplexes add a third floor, a rooftop room or a family lounge, and some come with a boys' quarters (BQ) at the back.",
+          "Because the side walls are shared, light comes in mainly from the front and the back of the house. Good design makes a big difference here. Large windows, open-plan rooms and features like a central atrium or a light well can keep a terrace duplex bright all day.",
+        ],
+      },
+      {
+        heading: "End units and middle units",
+        paragraphs: [
+          "In any row of terrace duplexes, you'll find two kinds of home. A middle unit shares walls on both sides. An end unit, sometimes called a corner piece, shares just one wall, so it often gets more light, more outdoor space and a little more privacy. That's why end units are usually priced higher than middle units in the same row.",
+          "Neither one is better for everybody. It depends on what matters most to you: more space and light, or a home in the middle of the row at a lower price.",
+        ],
+      },
+      {
+        heading: "Why terrace duplexes are popular in Abuja",
+        paragraphs: [
+          "Terrace duplexes make good use of land, so developers can build family homes in established parts of the city where land is limited. For buyers, that usually means a duplex in a well-located, gated estate, often at a lower price than a semi-detached or detached duplex in the same area. Estate living also means shared security, and roads, landscaping and other common areas are usually looked after for everyone.",
+        ],
+      },
+      {
+        heading: "What to check before you buy one",
+        paragraphs: [
+          "A terrace duplex is a good buy when the basics are clear. Before you commit, ask:",
+        ],
+        items: [
+          "Does the estate have a clear title to the whole land, and what title will you get for your home?",
+          "Does the development have building approval?",
+          "What does the service charge cover, and how are the common areas looked after?",
+          "Is the home an end unit or a middle unit, and how does that change the light and outdoor space?",
+          "If you're buying off-plan, how is construction progress shared with buyers, and how are payments tied to it?",
+        ],
+      },
+      {
+        heading: "",
+        paragraphs: [
+          "Ask your own lawyer to review the title and transaction documents before you pay.",
+        ],
+      },
+      {
+        heading: "A terrace duplex in Gwarinpa: The Midtown Terraces",
+        paragraphs: [
+          "The Midtown Terraces is a development of four terrace duplexes in Gwarimpa II Estate, Gwarinpa. Each home has four bedrooms over three floors, ensuite bedrooms, open-plan living, recessed balconies and its own landscaped green space. The four homes sit around a central atrium, which brings natural light and air into the middle of the building.",
+          "Buyers pay through Build As You Pay, with each payment following a completed construction milestone.",
+        ],
+        paragraphLink: {
+          label: "The Midtown Terraces",
+          href: "/projects/midtown-terraces",
+        },
+      },
+    ],
+  },
+  {
+    slug: "terrace-vs-semi-detached-vs-detached-duplex",
+    title: "Terrace Duplex vs Semi-Detached vs Detached Duplex: What's the Difference?",
+    seoTitle: "Terrace vs Semi-Detached vs Detached Duplex: The Difference",
+    excerpt:
+      "Terrace, semi-detached and detached describe how a house sits next to its neighbours, changing the land, light, privacy and cost.",
+    metaDescription:
+      "Terrace, semi-detached or detached duplex? A simple comparison of shared walls, land, light, privacy and cost, so you can choose the right home in Abuja.",
+    date: "2026-11-17",
+    image: "/images/insights/duplex-types-compared.webp",
+    imageAlt:
+      "AI-generated editorial image comparing terrace, semi-detached and detached duplex homes in Abuja",
+    cta: {
+      label: "See a terrace duplex at The Midtown Terraces",
+      href: "/projects/midtown-terraces",
+    },
+    body: [
+      {
+        heading: "",
+        paragraphs: [
+          "In Nigeria, almost every family house you'll see listed is a duplex of some kind, and the word in front of it tells you a lot. Terrace, semi-detached and detached all describe how the house sits next to its neighbours, and that changes the land you get, the light in the rooms, how much privacy you have and how much the home costs. If you're comparing listings in Abuja, here's what each one means.",
+        ],
+      },
+      {
+        heading: "Detached duplex",
+        paragraphs: [
+          "A detached duplex stands on its own plot and doesn't share a wall with anyone. You'll sometimes see it listed as a \"fully detached\" duplex, which means the same thing. You get space on every side of the house, the most privacy and the most freedom to extend or landscape. It also needs the most land, which is why it usually costs the most in any given area.",
+        ],
+      },
+      {
+        heading: "Semi-detached duplex",
+        paragraphs: [
+          "A semi-detached duplex is one half of a pair. The two houses share one side wall and are often built as mirror images of each other on one plot. Each half has open space on three sides, so it usually gets more light than a terrace, and it costs less than a detached duplex in the same area. In Abuja, you'll find them in estates across Gwarinpa, Lokogoma, Katampe and Life Camp.",
+        ],
+      },
+      {
+        heading: "Terrace duplex",
+        paragraphs: [
+          "A terrace duplex sits in a row of joined houses. Middle units share a wall on both sides, and end units share just one. Rows fit more homes onto the same land, so terrace duplexes are often the most affordable way to own a duplex in a gated estate in a well-located part of the city. Each home is still completely your own, with its own front door, stairs, kitchen and bedrooms.",
+        ],
+      },
+      {
+        heading: "Side by side",
+        paragraphs: [
+          "The main differences become easier to see when the three types are compared directly:",
+        ],
+        items: [
+          "Shared walls: terrace homes share two walls, or one for an end unit; semi-detached homes share one; detached homes share none.",
+          "How they are built: terrace homes come in rows, semi-detached homes in pairs, and detached homes stand alone.",
+          "Land around the house: terrace homes usually have space at the front and back, semi-detached homes on three sides, and detached homes on all sides.",
+          "Light and privacy: both generally increase as you move from a middle terrace to semi-detached and then detached.",
+          "Cost in the same area: terrace homes are usually the lowest, semi-detached homes sit in between, and detached homes are usually the highest.",
+        ],
+      },
+      {
+        heading: "Which one suits you?",
+        paragraphs: [
+          "A detached duplex suits buyers who want the most space and privacy, and who are happy to pay for the land that comes with it. A semi-detached duplex is a middle ground, with more light and outdoor space than a terrace at a lower cost than a detached house.",
+          "A terrace duplex suits buyers who want a family-sized home in an established, well-located area, often inside a gated estate with shared security and common areas. For many buyers in Abuja, a good terrace in a great location is worth more than a detached house further out.",
+        ],
+      },
+      {
+        heading: "What to check, whichever you choose",
+        paragraphs: [
+          "Whatever the type, the checks are the same. Make sure the title is clear and your lawyer has reviewed it, that the building has approval, and that you understand any service charge. For a semi-detached or terrace duplex, also ask how shared walls, drains and boundaries are handled between neighbours.",
+        ],
+      },
+      {
+        heading: "See a terrace duplex done well",
+        paragraphs: [
+          "The Midtown Terraces in Gwarinpa is a development of four terrace duplexes, each with four bedrooms over three floors. The homes are built around a central atrium that brings light and air into the middle of the building, and each has its own landscaped green space.",
+        ],
+        paragraphLink: {
+          label: "The Midtown Terraces",
+          href: "/projects/midtown-terraces",
+        },
+      },
+    ],
+  },
+  {
+    slug: "is-gwarinpa-a-good-place-to-live",
+    title: "Is Gwarinpa a Good Place to Live? What Buyers Should Know",
+    seoTitle: "Is Gwarinpa a Good Place to Live? What Buyers Should Know",
+    excerpt:
+      "Gwarinpa is one of those places almost everyone in Abuja has an opinion about. This guide covers the basics for anyone thinking of moving there.",
+    metaDescription:
+      "Thinking of living in Gwarinpa, Abuja? What the district offers, who it suits, how it connects to the rest of the city and what to check before you buy.",
+    date: "2026-11-24",
+    image: "/images/insights/living-in-gwarinpa.webp",
+    imageAlt:
+      "AI-generated editorial image of a tree-lined residential avenue representing everyday life in Gwarinpa, Abuja",
+    cta: {
+      label: "Explore The Midtown Terraces in Gwarinpa",
+      href: "/projects/midtown-terraces",
+    },
+    body: [
+      {
+        heading: "",
+        paragraphs: [
+          "Some people know Gwarinpa for its avenues, some for its nightlife, and many because they grew up there or have family who live there. If you're thinking of moving to Gwarinpa, or you just want to understand the area better, this guide covers the basics.",
+        ],
+      },
+      {
+        heading: "A short history",
+        paragraphs: [
+          "Gwarinpa Estate was commissioned by the federal government under the late General Sani Abacha as a large planned housing estate for Abuja's growing population. It grew quickly from the early 2000s, and today it is widely described as the largest single housing estate in Nigeria and West Africa. The name comes from the Gwari people, the indigenous people of the area.",
+        ],
+      },
+      {
+        heading: "How the estate is laid out",
+        paragraphs: [
+          "The estate covers about 1,090 hectares and is divided into residential areas separated by numbered avenues, which is why you'll often hear addresses like \"off 3rd Avenue\" or \"by 6th Avenue\". The district has grown in phases, and areas such as Gwarimpa II Estate and Dawaki sit alongside the original estate.",
+          "Over the years, developers have also built smaller private estates inside Gwarinpa.",
+        ],
+      },
+      {
+        heading: "Schools",
+        paragraphs: [
+          "Gwarinpa has a wide choice of nursery, primary and secondary schools. They include Lead British International School, Lakeland School Abuja, Pace Setters Academy Gwarinpa, Sure Start Private Schools, Cherryfield Nursery and Primary School, Hands & Minds Integrative School and Inspire Academy.",
+        ],
+      },
+      {
+        heading: "Healthcare",
+        paragraphs: [
+          "Gwarinpa General Hospital serves the district, alongside private hospitals, clinics and pharmacies across the estate.",
+        ],
+      },
+      {
+        heading: "Shopping and everyday errands",
+        paragraphs: [
+          "For shopping, residents use malls such as Manhattan Mall and Pathfield Mall, as well as supermarkets, local markets and shops along the main avenues. Banks, filling stations and pharmacies are easy to find. Jabi Lake Mall is a short drive away when you want a bigger day out.",
+        ],
+      },
+      {
+        heading: "Food, leisure and nightlife",
+        paragraphs: [
+          "Gwarinpa is known for its restaurants, cafes and lounges, from places serving amala to spots for an evening out with friends. Park 24, also known as Kilowatt Garden, is a popular park and event venue, and there are football fields and tennis courts across the district.",
+        ],
+      },
+      {
+        heading: "Quick answers",
+        paragraphs: [
+          "Is Gwarinpa in Abuja? Yes. Gwarinpa is a district in the Federal Capital Territory, north-west of the city centre.",
+          "Is Gwarinpa under AMAC? Yes. It falls under the Abuja Municipal Area Council.",
+          "Gwarinpa or Gwarimpa? Both spellings are used. You'll see Gwarimpa on many official addresses and Gwarinpa on most maps and listings.",
+          "Is Gwarinpa close to Kubwa? Yes. Kubwa is one of the districts that borders Gwarinpa.",
+          "What is Gwarinpa's postal code? 900108.",
+        ],
+      },
+      {
+        heading: "A new home in Gwarinpa",
+        paragraphs: [
+          "The Midtown Terraces is a development of four terrace duplexes in Gwarimpa II Estate, each with four bedrooms over three floors, built around a central atrium, with its own landscaped green space.",
+        ],
+        paragraphLink: {
+          label: "The Midtown Terraces",
+          href: "/projects/midtown-terraces",
+        },
+      },
+    ],
+  },
+  {
+    slug: "best-places-to-live-in-abuja",
+    title: "Best Places to Live in Abuja: Top Areas and Who They Suit",
+    seoTitle: "Best Places to Live in Abuja: Top Areas and Who They Suit",
+    excerpt:
+      "Abuja's districts each have their own character. Here's a guide to the most popular areas, and who each one suits.",
+    metaDescription:
+      "The best places to live in Abuja, from Maitama and Asokoro to Jabi, Life Camp and Gwarinpa: what each area is like and who it suits.",
+    date: "2026-12-01",
+    image: "/images/insights/best-places-to-live-abuja.webp",
+    imageAlt:
+      "AI-generated editorial panorama representing Abuja's green residential districts and modern city centre",
+    cta: {
+      label: "Arrange a visit to The Midtown Terraces",
+      href: "/projects/midtown-terraces",
+    },
+    body: [
+      {
+        heading: "",
+        paragraphs: [
+          "\"What are the best places to live in Abuja?\" is one of the first questions people ask when they're planning a move, whether they're coming from another city or from abroad. The honest answer is that it depends on how you live: where you work, where your children go to school and the kind of home you want. This guide walks through Abuja's most popular areas so you can see which ones fit.",
+        ],
+      },
+      {
+        heading: "How Abuja is laid out",
+        paragraphs: [
+          "Abuja was planned in phases. Phase 1 is the most developed and includes Maitama, Asokoro, Wuse, Garki and Guzape, close to the Central Area. Phase 2 includes districts such as Jabi, Utako, Katampe, Jahi and Apo. Phase 3 is further out and includes established residential districts such as Gwarinpa and Life Camp, along with newer ones such as Lokogoma. In general, the further out you go, the more home and land you get for the same budget, and the longer the drive into the centre.",
+        ],
+      },
+      {
+        heading: "Maitama",
+        paragraphs: [
+          "Maitama is one of Abuja's most exclusive residential districts. It has wide, quiet roads, large homes and many of the city's embassies and top hotels. It suits buyers who want to live close to the heart of the city in a calm, established setting.",
+        ],
+      },
+      {
+        heading: "Asokoro",
+        paragraphs: [
+          "Asokoro is one of the most prestigious districts in the country, with wide roads, large houses and many official residences. It suits buyers looking for privacy and a central address.",
+        ],
+      },
+      {
+        heading: "Guzape",
+        paragraphs: [
+          "Guzape, sometimes called Asokoro Extension, is the developing part of Phase 1. The land is green and hilly, many new homes are going up, and the Central Area is about 10 to 15 minutes away. It suits buyers who want a central location and a newer home.",
+        ],
+      },
+      {
+        heading: "Wuse",
+        paragraphs: [
+          "Wuse is one of Abuja's liveliest districts, with restaurants, hotels, shops and nightlife close together. It suits people who like to be near the action and want a short trip to work in the city centre.",
+        ],
+      },
+      {
+        heading: "Jabi",
+        paragraphs: [
+          "Jabi is green and open, with tree-lined streets and Jabi Lake at its centre. It's close to Wuse, Gwarinpa and the Central Business District, with schools, banks, Jabi Lake Mall and plenty of restaurants nearby. It suits families who want space without being far from town.",
+        ],
+      },
+      {
+        heading: "Katampe",
+        paragraphs: [
+          "Katampe sits next to Maitama and Gwarinpa, and its northern part, Katampe Extension, is a diplomatic zone. Katampe Hill is one of the highest points in the capital. The district is mainly residential and about 15 to 20 minutes from the Central Area.",
+        ],
+      },
+      {
+        heading: "Life Camp",
+        paragraphs: [
+          "Life Camp is a quiet, leafy residential district in Phase 3 with good roads and some of the best views of the city. It's popular with families and the expatriate community, and the city centre is about 15 minutes away.",
+        ],
+      },
+      {
+        heading: "Gwarinpa",
+        paragraphs: [
+          "Gwarinpa is home to what is widely described as the largest single housing estate in Nigeria and West Africa. It has its own malls, markets, schools, hospitals and restaurants, which is why people call it a city within the city. It suits families who want everything close to home, about 15 to 20 minutes from the city centre.",
+        ],
+        paragraphLink: {
+          label: "Gwarinpa",
+          href: "/insights/is-gwarinpa-a-good-place-to-live",
+        },
+      },
+      {
+        heading: "Lokogoma",
+        paragraphs: [
+          "Lokogoma has grown quickly into one of the busiest residential areas in Phase 3, with many gated estates along the Lokogoma Expressway. It suits buyers who want a newer home in an estate and don't mind a drive of about 20 minutes into the Central Business District.",
+        ],
+      },
+      {
+        heading: "How to choose",
+        paragraphs: [],
+        items: [
+          "Start with your daily drive. Work out where you'll spend most weekdays and look at the areas around it.",
+          "Think about schools. If you have children, check the schools near each area before you choose a home.",
+          "Decide on the kind of home. Central districts tend to have larger plots and fewer new homes. Areas further out have more new estates and family-sized homes.",
+          "Visit at different times. Spend time in your top two or three areas on a weekday and at the weekend.",
+        ],
+      },
+      {
+        heading: "A family home in Gwarinpa",
+        paragraphs: [
+          "The Midtown Terraces in Gwarimpa II Estate is a development of four terrace duplexes, each with four bedrooms over three floors, built around a central atrium. At the latest verified project update, roofing and plastering were underway, with projected completion in Q4 2026. Two of the four homes were available.",
+        ],
+        paragraphLink: {
+          label: "The Midtown Terraces",
+          href: "/projects/midtown-terraces",
+        },
+      },
+    ],
+  },
+  {
+    slug: "how-nigerians-abroad-can-buy-home-abuja",
+    title: "How Nigerians Abroad Can Buy a Home in Abuja",
+    seoTitle: "How Nigerians Abroad Can Buy a Home in Abuja: Step by Step",
+    excerpt:
+      "Buying a home in Abuja while you live abroad is very possible. Knowing the steps before you start keeps surprises out of the process.",
+    metaDescription:
+      "Buying property in Nigeria from the diaspora? A step-by-step guide to buying a home in Abuja from abroad.",
+    date: "2026-12-05",
+    image: "/images/insights/nigerians-abroad-buy-home-abuja.webp",
+    imageAlt:
+      "AI-generated editorial image of a Nigerian buyer abroad reviewing Abuja home plans during a video call",
+    cta: {
+      label: "Start with The Midtown Terraces",
+      href: "/projects/midtown-terraces",
+    },
+    body: [
+      {
+        heading: "",
+        paragraphs: [
+          "Plenty of Nigerians in the diaspora buy homes in Abuja. What makes it work is knowing the steps before you start, so nothing catches you by surprise halfway through. Here's how the process usually goes, one step at a time.",
+        ],
+      },
+      {
+        heading: "1. Decide what you're buying, and why",
+        paragraphs: [
+          "Start with what the home is for. A family home you'll move into, a base for visits, and a home you'll let out until you move back can lead to different choices of area and house type. Decide on the number of bedrooms you need and whether you want a terrace, semi-detached or detached duplex.",
+        ],
+      },
+      {
+        heading: "2. Choose your area",
+        paragraphs: [
+          "Abuja's districts each have their own character. Central districts such as Maitama and Asokoro are close to government offices and embassies, while established residential districts such as Gwarinpa and Life Camp offer family homes with schools, shopping and healthcare close by. Our guide to the best places to live in Abuja walks through the main areas.",
+        ],
+        paragraphLink: {
+          label: "best places to live in Abuja",
+          href: "/insights/best-places-to-live-in-abuja",
+        },
+      },
+      {
+        heading: "3. Decide between a finished home and a new build",
+        paragraphs: [
+          "You can buy a home that's already built, or buy a new home from a developer while it's being built, known as buying off-plan. Off-plan homes are often paid for in instalments as the work goes on, which suits many buyers abroad. A finished home lets you see exactly what you're getting from day one.",
+        ],
+      },
+      {
+        heading: "4. Shortlist developers by what they've built",
+        paragraphs: [
+          "Look for developers with finished homes or work you can see under construction, not just renders. Check their past developments, ask how they share progress with buyers, and confirm the company is registered with the Corporate Affairs Commission.",
+        ],
+      },
+      {
+        heading: "5. Verify before you pay",
+        paragraphs: [
+          "Ask your own lawyer in Nigeria to review the title, the building approval and the sale agreement before you make any payment. Our guide to buying property in Abuja from abroad covers these checks in detail.",
+        ],
+        paragraphLink: {
+          label: "buying property in Abuja from abroad",
+          href: "/insights/buy-property-abuja-from-abroad",
+        },
+      },
+      {
+        heading: "6. Understand exactly how payment works",
+        paragraphs: [
+          "Make sure you know how much each payment is, when it's due and what it covers. Pay only into the developer's company account, never into a personal account, and keep every receipt and agreement together. If payments are tied to construction, ask how you'll know each part of the work is finished before the next payment is due.",
+        ],
+      },
+      {
+        heading: "7. Follow the build from abroad",
+        paragraphs: [
+          "If you're buying off-plan, you should be able to follow the work without flying home. Ask for dated photos or videos of each completed construction milestone, and use your visits home to see the site for yourself.",
+        ],
+      },
+      {
+        heading: "8. Complete the paperwork and collect your keys",
+        paragraphs: [
+          "When the home is finished, you'll go through a final inspection, collect your keys and receive your documents, including the deed of assignment. Your lawyer can then help with Governor's Consent and registration, so the home is fully and properly in your name.",
+        ],
+      },
+      {
+        heading: "Buying at The Midtown Terraces from abroad",
+        paragraphs: [
+          "At The Midtown Terraces in Gwarinpa, buyers pay through Build As You Pay. The price is split into five payments of 20%, and each one follows a completed construction milestone, so your money always matches work that's already done. Every milestone is recorded with photos, so you can follow the build from wherever you live.",
+        ],
+        paragraphLink: {
+          label: "Build As You Pay",
+          href: "/insights/build-as-you-pay-explained",
+        },
+      },
+    ],
+  },
+  {
     "slug": "build-as-you-pay-explained",
     "title": "Build As You Pay: How Criterion Homes' Milestone Payments Work",
     "excerpt": "Learn how Criterion Homes' Build As You Pay links five 20% instalments to completed construction milestones, with documented progress towards handover.",
