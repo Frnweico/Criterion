@@ -131,9 +131,9 @@ const APPROVED_INSIGHTS: BlogPost[] = [
     metaDescription:
       "What a terrace duplex is in Nigeria, what one looks like inside, how end and middle units differ, and what to check before you buy one in Abuja.",
     date: "2026-11-10",
-    image: "/images/midtown-hero.webp",
+    image: "/images/insights/what-is-a-terrace-duplex.webp",
     imageAlt:
-      "Architectural render of The Midtown Terraces in Gwarinpa, Abuja",
+      "AI-generated editorial image of contemporary terrace duplexes in a leafy Abuja neighbourhood",
     cta: {
       label: "Explore The Midtown Terraces",
       href: "/projects/midtown-terraces",
@@ -213,9 +213,9 @@ const APPROVED_INSIGHTS: BlogPost[] = [
     metaDescription:
       "Terrace, semi-detached or detached duplex? A simple comparison of shared walls, land, light, privacy and cost, so you can choose the right home in Abuja.",
     date: "2026-11-17",
-    image: "/images/insights/buying-off-plan-gwarinpa.webp",
+    image: "/images/insights/duplex-types-compared.webp",
     imageAlt:
-      "The Midtown Terraces under construction in Gwarinpa, Abuja",
+      "AI-generated editorial image comparing terrace, semi-detached and detached duplex homes in Abuja",
     cta: {
       label: "See a terrace duplex at The Midtown Terraces",
       href: "/projects/midtown-terraces",
@@ -292,9 +292,9 @@ const APPROVED_INSIGHTS: BlogPost[] = [
     metaDescription:
       "Thinking of living in Gwarinpa, Abuja? What the district offers, who it suits, how it connects to the rest of the city and what to check before you buy.",
     date: "2026-11-24",
-    image: "/images/insights/buying-off-plan-gwarinpa.webp",
+    image: "/images/insights/living-in-gwarinpa.webp",
     imageAlt:
-      "The Midtown Terraces under construction in Gwarinpa, Abuja",
+      "AI-generated editorial image of a tree-lined residential avenue representing everyday life in Gwarinpa, Abuja",
     cta: {
       label: "Explore The Midtown Terraces in Gwarinpa",
       href: "/projects/midtown-terraces",
@@ -374,9 +374,9 @@ const APPROVED_INSIGHTS: BlogPost[] = [
     metaDescription:
       "The best places to live in Abuja, from Maitama and Asokoro to Jabi, Life Camp and Gwarinpa: what each area is like and who it suits.",
     date: "2026-12-01",
-    image: "/images/insights/buy-property-abuja-from-abroad.webp",
+    image: "/images/insights/best-places-to-live-abuja.webp",
     imageAlt:
-      "Abuja city gateway",
+      "AI-generated editorial panorama representing Abuja's green residential districts and modern city centre",
     cta: {
       label: "Arrange a visit to The Midtown Terraces",
       href: "/projects/midtown-terraces",
@@ -483,9 +483,9 @@ const APPROVED_INSIGHTS: BlogPost[] = [
     metaDescription:
       "Buying property in Nigeria from the diaspora? A step-by-step guide to buying a home in Abuja from abroad.",
     date: "2026-12-05",
-    image: "/images/insights/buy-property-abuja-from-abroad.webp",
+    image: "/images/insights/nigerians-abroad-buy-home-abuja.webp",
     imageAlt:
-      "Abuja city gateway",
+      "AI-generated editorial image of a person-free remote property-research workspace with Abuja home plans",
     cta: {
       label: "Start with The Midtown Terraces",
       href: "/projects/midtown-terraces",
