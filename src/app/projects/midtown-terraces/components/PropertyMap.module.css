@@ -1,0 +1,57 @@
+.wrap {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  background: #f4f4f4;
+  overflow: hidden;
+}
+.map {
+  position: absolute;
+  inset: 0;
+}
+.fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* Figma "Map label": white card, 1px border, dot + label. */
+.marker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid #000;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #000;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(25, 25, 25, 0.08);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #000;
+  flex: none;
+}
+
+@media (min-width: 1024px) {
+  .wrap {
+    height: 640px;
+  }
+  .marker {
+    gap: 10px;
+    border-color: var(--tmt-sky);
+    font-size: 16px;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+}

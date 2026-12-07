@@ -1,0 +1,1027 @@
+/*
+ * The Midtown Terraces: page styles.
+ * Mobile first (Figma mobile frame, 393px). Desktop from 1024px (Figma desktop frame, 1440px).
+ * Tokens: CODEX can map these onto the site's existing --color-* variables.
+ */
+.page {
+  --tmt-carbon: #191919;
+  --tmt-platinum: #fcfbff;
+  --tmt-sky: #96cad9;
+  --tmt-beige: #8c897a;
+  --tmt-wine: #894350;
+  --tmt-dark-green: #30352f;
+  --tmt-rule: #cccccc;
+  --tmt-hairline: rgba(0, 0, 0, 0.2);
+  --tmt-muted: #737373;
+  --tmt-panel: #f1f1f1;
+  --tmt-tab: #d1d1d1;
+  --tmt-progress-text: #8a8b7c;
+  --tmt-gutter: 20px;
+
+  font-family: var(--font-primary, "Manrope Variable", "Manrope", system-ui, sans-serif);
+  color: #000;
+  background: var(--tmt-platinum);
+  -webkit-font-smoothing: antialiased;
+}
+.page p,
+.page h1,
+.page h2 {
+  margin: 0;
+}
+.page a {
+  color: inherit;
+}
+
+/* ── Shared type ── */
+.h1 {
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 0.9;
+  letter-spacing: -1.2px;
+  text-transform: capitalize;
+  text-align: center;
+  padding: 0 20px;
+}
+.h3 {
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -1.2px;
+  text-transform: capitalize;
+}
+.h3Loc,
+.h3Pay,
+.h3View {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: -1.4px;
+  text-transform: capitalize;
+}
+.lead,
+.body {
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.smallLabel {
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.diamond {
+  display: none;
+  width: 8px;
+  height: 8px;
+  margin: 0 1.66px;
+  background: #000;
+  transform: rotate(45deg);
+}
+
+/* ── Breadcrumb ── */
+.breadcrumb {
+  display: none;
+}
+
+/* ── Hero ── */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding-top: 48px;
+}
+.heroText {
+  width: min(347px, 100% - 40px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-align: center;
+}
+.textLink {
+  margin-top: 16px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #000;
+  font-size: 12px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+.textLink:hover {
+  opacity: 0.6;
+}
+.heroImage {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background: var(--tmt-panel);
+}
+.heroMedia {
+  object-fit: cover;
+}
+
+/* ── Availability ── */
+.availability {
+  padding: 48px var(--tmt-gutter);
+}
+.availGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.remain {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+.wine {
+  color: var(--tmt-wine);
+}
+.availProgress {
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.prices {
+  display: flex;
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--tmt-rule);
+}
+.prices > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  white-space: nowrap;
+}
+.priceLabel {
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.priceValue {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+.availCta {
+  margin-top: 24px;
+}
+
+/* ── Construction progress ── */
+.progress {
+  background: #fff;
+  padding: 48px var(--tmt-gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.progressIntro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.dates {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.dates strong {
+  font-weight: 700;
+}
+
+/* ── The home ── */
+.home {
+  padding: 48px var(--tmt-gutter);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+.homeBody {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.homeIntro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.specs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.specs thead {
+  display: none;
+}
+.specs tbody tr {
+  border-top: 1px solid var(--tmt-hairline);
+}
+.specs tbody tr:last-child {
+  border-bottom: 1px solid var(--tmt-hairline);
+}
+.specs th,
+.specs td {
+  padding: 17px 0 16px;
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+}
+.specs tbody th {
+  opacity: 0.55;
+  white-space: nowrap;
+  padding-right: 16px;
+}
+.specs td {
+  text-align: right;
+}
+
+/* ── Floor plans ── */
+.floors {
+  padding: 48px var(--tmt-gutter);
+}
+
+/* ── Gallery ── */
+.gallery {
+  padding: 48px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.galleryTitle {
+  padding: 0 var(--tmt-gutter);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -1.2px;
+}
+.galleryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.galleryMain {
+  width: 100%;
+  aspect-ratio: 379 / 255;
+}
+.galleryThumbs {
+  display: flex;
+  gap: 12px;
+  padding: 0 var(--tmt-gutter);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.galleryThumbs::-webkit-scrollbar {
+  display: none;
+}
+.galleryThumb {
+  flex: none;
+  width: 238px;
+  height: 159px;
+  scroll-snap-align: start;
+}
+.disclaimer {
+  align-self: center;
+  max-width: 297px;
+  padding: 0 var(--tmt-gutter);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: -0.12px;
+  text-align: center;
+}
+
+/* ── Location ── */
+.location {
+  padding: 64px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.locationHead {
+  padding: 0 var(--tmt-gutter);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+.locationIntro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.addressRow {
+  padding: 0 var(--tmt-gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.address,
+.nearby {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.addressText {
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+}
+.nearby ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nearby li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--tmt-rule);
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.nearbyMark {
+  display: none;
+}
+.nearbyDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #000;
+  flex: none;
+}
+
+/* ── Build As You Pay ── */
+.pay {
+  background: #fff;
+  padding: 64px var(--tmt-gutter) 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+.payTop {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.payIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.payIntro > :first-child {
+  margin-bottom: 24px;
+}
+.priceBox {
+  width: 100%;
+  border: 1px solid var(--tmt-rule);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.priceBoxLabel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+  color: var(--tmt-muted);
+}
+.softDiamond {
+  display: none;
+  width: 13.123px;
+  height: 13.123px;
+  margin: 0 2.72px;
+  background: rgba(0, 0, 0, 0.2);
+  transform: rotate(45deg);
+  flex: none;
+}
+.priceBoxValue {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+.schedule {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+.schedule thead th {
+  padding: 0 0 12px;
+  border-bottom: 1px solid #000;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--tmt-muted);
+  text-align: left;
+}
+.schedule tbody tr {
+  border-bottom: 1px solid var(--tmt-rule);
+}
+.schedule tbody th,
+.schedule tbody td {
+  padding: 20px 0;
+  font-weight: 400;
+  text-align: left;
+  vertical-align: middle;
+}
+.milestone {
+  display: block;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+.done .milestone {
+  color: #9e9e9e;
+}
+.paymentMobile {
+  display: block;
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+  color: var(--tmt-muted);
+}
+.payCol {
+  display: none;
+}
+.statusCol {
+  text-align: right !important;
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.joining {
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.joining strong {
+  font-weight: 400;
+}
+
+/* ── Private viewing ── */
+.viewing {
+  padding: 64px var(--tmt-gutter);
+}
+.viewingBox {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.viewingIntro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.h3View {
+  max-width: 301px;
+}
+
+/* ── Buyer checklist ── */
+.checklist {
+  background: var(--tmt-carbon);
+  color: var(--tmt-platinum);
+  padding: 64px var(--tmt-gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.checklistLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+.checklistTitle {
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -1.2px;
+  text-transform: capitalize;
+}
+.checklistRight {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.checklistIntro {
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.checklistInput {
+  border: 0;
+  border-bottom: 1px solid #fff;
+  background: transparent;
+  padding: 16px 16px 17px;
+  font: inherit;
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+  color: #fff;
+  outline: none;
+}
+.checklistInput::placeholder {
+  color: #fff;
+  opacity: 0.5;
+}
+.checklistActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.checklistNote {
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: -0.12px;
+}
+
+/* ═════════════ Desktop (Figma 1440 frame) ═════════════ */
+@media (min-width: 1024px) {
+  .page {
+    --tmt-gutter: 40px;
+  }
+  .h1 {
+    font-size: clamp(64px, 5.56vw, 80px);
+    letter-spacing: -0.05em;
+    max-width: 618px;
+    padding: 0;
+  }
+  .h3,
+  .h3Loc,
+  .h3Pay,
+  .h3View {
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -2.4px;
+  }
+  .lead {
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.24px;
+  }
+  .body {
+    font-size: 20px;
+    line-height: 1.3;
+    letter-spacing: -0.4px;
+  }
+  .smallLabel {
+    font-weight: 400;
+    font-size: 16px;
+  }
+  .diamond {
+    display: block;
+  }
+
+  .breadcrumb {
+    display: flex;
+    gap: 6px;
+    padding: 32px 40px;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.16px;
+  }
+  .breadcrumb a {
+    text-decoration: none;
+  }
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .breadcrumb [aria-current] {
+    font-weight: 700;
+  }
+
+  .hero {
+    gap: 73px;
+    padding-top: 100px;
+  }
+  .heroText {
+    width: auto;
+    gap: 16px;
+  }
+  .eyebrow {
+    font-size: 16px;
+  }
+  .textLink {
+    margin-top: 22px;
+    padding-bottom: 4px;
+    font-size: 14px;
+  }
+  .heroImage {
+    height: clamp(560px, 60.75vw, 875px);
+  }
+
+  /* 2×2 grid with a centre divider and a cross rule (Figma Group 1597888751). */
+  .availability {
+    padding: 48px 40px;
+  }
+  .availGrid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 187px 187px;
+    gap: 0;
+  }
+  .availGrid::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    border-left: 1px solid var(--tmt-rule);
+  }
+  .availGrid::after {
+    content: "";
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    top: 187px;
+    border-top: 1px solid var(--tmt-rule);
+  }
+  .remain {
+    padding-top: 79px;
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: -1.44px;
+  }
+  .availProgress {
+    padding: 79px 0 0 58px;
+    max-width: 680px;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.24px;
+  }
+  .prices {
+    padding-top: 62px;
+    border-top: 0;
+    gap: 116px;
+  }
+  .prices > div {
+    flex: none;
+    gap: 12px;
+  }
+  .priceLabel {
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.24px;
+  }
+  .priceValue {
+    font-size: 28px;
+    letter-spacing: -0.28px;
+  }
+  .availCta {
+    margin-top: 0;
+    padding: 62px 0 0 58px;
+  }
+
+  .progress {
+    padding: 96px 40px;
+    gap: 80px;
+  }
+  .progressHeader {
+    display: flex;
+    justify-content: center;
+  }
+  .progressIntro {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .progressIntro .h3 {
+    max-width: 417px;
+  }
+  .progressIntro .lead {
+    max-width: 753px;
+  }
+  .dates {
+    gap: 8px;
+    font-size: 20px;
+    letter-spacing: -0.4px;
+  }
+
+  .home {
+    padding: 50px 40px 100px;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .homeBody {
+    width: min(809px, 60%);
+    gap: 64px;
+  }
+  .homeIntro {
+    max-width: 667px;
+    gap: 24px;
+  }
+  .specs {
+    font-size: 20px;
+    letter-spacing: -0.4px;
+  }
+  .specs thead {
+    display: table-header-group;
+  }
+  .specs thead th {
+    color: var(--tmt-beige);
+  }
+  .specs tr,
+  .specs tbody tr,
+  .specs tbody tr:last-child {
+    border-top: 0;
+    border-bottom: 2px solid var(--tmt-hairline);
+  }
+  .specs th,
+  .specs td {
+    padding: 19px 16px;
+  }
+  .specs tbody th {
+    opacity: 1;
+  }
+  .specs th:first-child {
+    width: 300px;
+  }
+  .specs td {
+    text-align: left;
+  }
+
+  .floors {
+    padding: 64px 40px 96px;
+  }
+
+  .gallery {
+    padding: 96px 0 64px;
+    gap: 40px;
+    align-items: center;
+  }
+  .galleryTitle {
+    font-size: 64px;
+    letter-spacing: -3.2px;
+    text-align: center;
+  }
+  .galleryGrid {
+    width: 100%;
+    flex-direction: row;
+    gap: 10px;
+    overflow: hidden;
+  }
+  .galleryMain {
+    flex: none;
+    width: 79%;
+    aspect-ratio: 1138 / 757;
+  }
+  .galleryThumbs {
+    flex: none;
+    flex-direction: column;
+    width: 23%;
+    gap: 10px;
+    padding: 0;
+    overflow: visible;
+  }
+  .galleryThumb {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 329 / 181.6;
+  }
+  .disclaimer {
+    max-width: none;
+    font-weight: 300;
+    font-size: 16px;
+    letter-spacing: -0.16px;
+  }
+
+  .location {
+    padding: 100px 0;
+    gap: 64px;
+    align-items: center;
+  }
+  .locationHead {
+    align-items: center;
+    gap: 64px;
+  }
+  .locationIntro {
+    max-width: 907px;
+    gap: 25px;
+    text-align: center;
+  }
+  .addressRow {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .addressText {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.24px;
+  }
+  .nearby {
+    width: min(609px, 45%);
+    gap: 16px;
+  }
+  .nearby ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .nearby li {
+    padding: 0;
+    border: 0;
+    gap: 14px;
+    align-items: flex-start;
+    font-size: 20px;
+    letter-spacing: -0.4px;
+  }
+  .nearbyMark {
+    display: block;
+    width: 32.375px;
+    height: 24.375px;
+  }
+  .nearbyDot {
+    display: none;
+  }
+
+  .pay {
+    padding: 80px 40px;
+    gap: 64px;
+  }
+  .payTop {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .payIntro {
+    width: 537px;
+    gap: 32px;
+  }
+  .payIntro > :first-child {
+    margin-bottom: 0;
+  }
+  .payIntro .h3Pay {
+    width: 600px;
+    max-width: none;
+  }
+  .payIntro .lead {
+    max-width: 403px;
+  }
+  .priceBox {
+    width: min(670px, 49%);
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 36px 24px;
+  }
+  .priceBoxWide {
+    width: min(1022px, 75%);
+  }
+  .priceBoxLabel {
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.24px;
+    color: #000;
+  }
+  .softDiamond {
+    display: block;
+  }
+  .priceBoxValue {
+    font-size: 28px;
+    letter-spacing: -0.28px;
+  }
+  .schedule thead th {
+    padding: 0 24px 16px;
+    border-bottom: 2px solid var(--tmt-rule);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.3;
+    letter-spacing: -0.4px;
+    text-transform: none;
+    color: var(--tmt-beige);
+  }
+  .schedule tbody tr {
+    border-bottom: 2px solid var(--tmt-rule);
+  }
+  .schedule tbody th,
+  .schedule tbody td {
+    padding: 48px 24px;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.24px;
+  }
+  .schedule th:first-child {
+    width: 592px;
+  }
+  .milestone {
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: -0.24px;
+  }
+  .done .milestone {
+    color: #000;
+    opacity: 0.3;
+  }
+  .paymentMobile {
+    display: none;
+  }
+  .payCol {
+    display: table-cell;
+  }
+  .statusCol {
+    font-size: 24px;
+  }
+  .joining {
+    font-size: 20px;
+    letter-spacing: -0.4px;
+  }
+  .joining strong {
+    font-weight: 700;
+  }
+
+  .viewing {
+    padding: 92px;
+  }
+  .viewingBox {
+    border: 1px solid var(--tmt-hairline);
+    padding: 80px;
+    gap: 37px;
+    align-items: center;
+  }
+  .viewingBox > * {
+    width: min(1084px, 100%);
+  }
+  .viewingIntro {
+    gap: 8px;
+  }
+  .h3View {
+    max-width: 582px;
+  }
+
+  .checklist {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: clamp(80px, 17.4vw, 251px);
+    padding: 100px 40px 100px;
+  }
+  .checklistLeft {
+    width: 447px;
+    gap: 24px;
+  }
+  .checklistTitle {
+    font-size: 64px;
+    letter-spacing: -3.2px;
+  }
+  .checklistRight {
+    width: 435px;
+    gap: 32px;
+  }
+  .checklistIntro {
+    font-size: 20px;
+    letter-spacing: -0.4px;
+  }
+  .checklistInput {
+    border-bottom-color: var(--tmt-rule);
+    padding: 20px 16px;
+  }
+  .checklistActions {
+    margin-top: 32px;
+  }
+  .checklistNote {
+    font-weight: 300;
+    font-size: 16px;
+    letter-spacing: -0.16px;
+  }
+}

@@ -1,44 +1,29 @@
-import { pageMetadata, projectListingJsonLd } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Breadcrumb from "@/components/Breadcrumb/Breadcrumb";
+import Link from "next/link";
 import ChecklistSection from "@/components/ChecklistSection/ChecklistSection";
-import FloorPlan from "@/components/FloorPlan/FloorPlan";
 import Footer from "@/components/Footer/Footer";
 import Gallery from "@/components/Gallery/Gallery";
-import NextProperty from "@/components/NextProperty/NextProperty";
-import LocationStory from "@/components/LocationStory/LocationStory";
-import PaymentPlan from "@/components/PaymentPlan/PaymentPlan";
-import PrivateViewingForm from "@/components/PrivateViewingForm/PrivateViewingForm";
-import ReasonsList from "@/components/ReasonsList/ReasonsList";
-import ScrollStory from "@/components/ScrollStory/ScrollStory";
-import SectionHeader from "@/components/SectionHeader/SectionHeader";
-import ProjectVideo from "@/components/ProjectVideo/ProjectVideo";
+import { GALLERY as EXISTING_GALLERY, GALLERY_NOTE } from "@/lib/midtown";
 import { getProject } from "@/lib/projects";
-import {
-  ADDRESS_BODY,
-  ADDRESS_HEADING,
-  ESSENTIALS,
-  FLOORS,
-  GALLERY,
-  GALLERY_NOTE,
-  LOCATION_POINTS,
-  LOCATION_QUOTE,
-  MIDTOWN_TAGLINE,
-  PAYMENT,
-  PAYMENT_INTRO,
-  PHILOSOPHY,
-  PHILOSOPHY_INTRO,
-  PROXIMITY,
-  REASONS,
-  SPECIFICATION,
-  VIEWING_INTRO,
-} from "@/lib/midtown";
-import styles from "./midtown.module.css";
+import { pageMetadata, projectListingJsonLd } from "@/lib/seo";
+import { HERO, HOME, LOCATION, PAYMENT, PROGRESS, PROPERTY, VIEWING } from "./content";
+import { Button, SectionHeader } from "./components/ui";
+import ProgressAccordion from "./components/ProgressAccordion";
+import FloorPlans from "./components/FloorPlans";
+import PropertyMapClient from "./components/PropertyMapClient";
+import ViewingForm from "./components/ViewingForm";
+import s from "./page.module.css";
 
 const project = getProject("midtown-terraces")!;
+const galleryPhotos = EXISTING_GALLERY.slice(0, 5);
 
-export const metadata: Metadata = pageMetadata("/projects/midtown-terraces", "The Midtown Terraces in Gwarinpa, Abuja", "Discover The Midtown Terraces: 4-bedroom terrace duplexes in Gwarinpa, Abuja, with everyday essentials close by and a calmer place to come home to.", "/images/midtown-main.jpg");
+export const metadata: Metadata = pageMetadata(
+  "/projects/midtown-terraces",
+  "The Midtown Terraces in Gwarinpa, Abuja",
+  "A home you can see taking shape. Four terrace homes in Gwarinpa, Abuja, built and paid for one milestone at a time.",
+  HERO.image,
+);
 
 export default function MidtownTerracesPage() {
   return (
@@ -46,229 +31,230 @@ export default function MidtownTerracesPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(projectListingJsonLd("/projects/midtown-terraces", project)).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(
+            projectListingJsonLd("/projects/midtown-terraces", project),
+          ).replace(/</g, "\\u003c"),
         }}
       />
-      <main>
-        {/* --- Hero ----------------------------------------------------
-            Figma 9342:5395 (desktop) / 9942:5285 (mobile): centred copy on
-            the platinum ground, then a full-bleed band of the cover artwork
-            cropped by its frame. The breadcrumb is a separate row above the
-            hero on desktop and is absent from the mobile frame. */}
-        <section className={styles.hero} aria-labelledby="project-heading">
-          <div className={styles.heroCrumb}>
-            <Breadcrumb
-              items={[
-                { label: "Home", href: "/" },
-                { label: "Projects", href: "/projects" },
-                { label: project.name },
-              ]}
-            />
-          </div>
+      <main className={s.page}>
 
-          <div className={styles.heroInner}>
-            <div className={styles.heroCopy}>
-              <div className={styles.heroHeadings}>
-                <p className={styles.heroLocation}>{project.location}</p>
-                <h1
-                  id="project-heading"
-                  className={styles.heroTitle}
-                  data-motion-line-safe
-                >
-                  Welcome to
-                  <br />
-                  {project.name}
-                </h1>
-              </div>
+      <nav className={s.breadcrumb} aria-label="Breadcrumb">
+        <Link href="/">Home</Link>
+        <span aria-hidden>/</span>
+        <Link href="/projects">Projects</Link>
+        <span aria-hidden>/</span>
+        <span aria-current="page">{PROPERTY.name}</span>
+      </nav>
 
-              <a href="#viewing" className={styles.heroLink}>
-                Book a private viewing
-              </a>
-            </div>
-
-            <div className={styles.heroFigure}>
-              <Image
-                src="/images/midtown-main.jpg"
-                alt={project.imageAlt}
-                width={1448}
-                height={1998}
-                sizes="100vw"
-                preload
-                className={styles.heroImage}
-              />
-            </div>
-          </div>
-        </section>
-
-        {/* --- Overview ------------------------------------------------
-            Figma 9342:5325 / 9942:5295: the section label sits alone in the
-            left column; the tagline and the spec table share the right one.
-            The "Specification / Details" row is the table's own heading and
-            is desktop-only. */}
-        <section className={styles.spec} aria-labelledby="spec-heading">
-          <div className={styles.specInner}>
-            <SectionHeader text="Overview" aria-hidden />
-
-            <div className={styles.specBody}>
-              <h2 id="spec-heading" className="visually-hidden">
-                Overview
-              </h2>
-              <p className={styles.specIntro}>{MIDTOWN_TAGLINE}</p>
-
-              <div className={styles.specTable}>
-                {/* Column headings only — the dt/dd pairs already carry the
-                    relationship for assistive tech. */}
-                <div
-                  className={`${styles.specRow} ${styles.specColHeadRow}`}
-                  aria-hidden
-                >
-                  <span className={`${styles.specLabel} ${styles.specColHead}`}>
-                    Specification
-                  </span>
-                  <span className={styles.specColHead}>Details</span>
-                </div>
-
-                <dl className={styles.specList}>
-                  {SPECIFICATION.map((row) => (
-                    <div key={row.label} className={styles.specRow}>
-                      <dt className={styles.specLabel}>{row.label}</dt>
-                      <dd className={styles.specValue}>{row.value}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* --- Address -------------------------------------------------
-            Figma 9345:5409 / 9942:5328: heading and body as two columns on
-            desktop, stacked on mobile. The picture (9345:5414) is inset to
-            the gutter rather than full-bleed. */}
-        <section className={styles.address} aria-labelledby="address-heading">
-          <div className={styles.addressInner}>
-            <h2
-              id="address-heading"
-              className={styles.addressHeading}
-              data-motion-line-safe
-            >
-              {ADDRESS_HEADING}
-            </h2>
-            <p className={styles.addressBody} data-motion-line-safe>
-              {ADDRESS_BODY}
-            </p>
-          </div>
-
-          <div className={styles.addressFigureWrap} data-motion-static>
-            <div className={styles.addressFigure}>
-              <ProjectVideo
-                className={styles.addressVideo}
-                src="/images/tmt-web-optimised.mp4"
-                poster="/images/midtown-address.webp"
-                alt="The Midtown Terraces frontage"
-                youtubeId="Ah-YE848T-Y"
-                title="The Midtown Terraces film"
-              />
-            </div>
-          </div>
-        </section>
-
-        {/* --- Design philosophy --------------------------------------- */}
-        <ScrollStory
-          id="philosophy"
-          heading="Design philosophy"
-          intro={PHILOSOPHY_INTRO}
-          points={PHILOSOPHY}
-          pinOnMobile
-        />
-
-        <Gallery
-          photos={GALLERY}
-          note={GALLERY_NOTE}
-          desktopPhotos={GALLERY}
-        />
-
-        {/* --- Location ------------------------------------------------
-            Its own component: the slides carry a section label rather than a
-            heading band, and two of the five swap the photograph for built
-            content — the drive times and the essentials list. Those used to
-            be repeated as standalone sections below; they are slides 2 and 5
-            of this story, so the duplicates are gone. */}
-        <LocationStory
-          points={LOCATION_POINTS}
-          quote={LOCATION_QUOTE}
-          proximity={PROXIMITY}
-          essentials={ESSENTIALS}
-        />
-
-        {/* --- Explore essentials --------------------------------------
-            Its own section in the frame (9342:5254). Still to be rebuilt to
-            the reference, and the map itself is blocked on a provider and pin
-            data — see TODO.md. */}
-        {/* --- Why buy -------------------------------------------------- */}
-        <section className={styles.reasons} aria-labelledby="reasons-heading">
-          <div className={styles.reasonsInner}>
-            <h2 id="reasons-heading" className={styles.sectionHeading}>
-              Why buy into {project.name}?
-            </h2>
-            <ReasonsList reasons={REASONS} />
-          </div>
-        </section>
-
-        {/* --- Floor plan ----------------------------------------------
-            FloorPlan owns the whole section: the frame puts the heading in
-            the same left column as the tabs (9418:5002). */}
-        <section className={styles.floors} aria-labelledby="floors-heading">
-          <FloorPlan floors={FLOORS} projectName={project.name} />
-        </section>
-
-        {/* --- Payment plan --------------------------------------------
-            Its own component: the frame pairs the copy with a ruled price
-            box and indents the milestone table (9342:5218). */}
-        <section className={styles.payment} aria-labelledby="payment-heading">
-          <PaymentPlan
-            payment={PAYMENT}
-            intro={PAYMENT_INTRO}
-            projectName={project.name}
-            completion={project.completion}
+      {/* ───────── Hero ───────── */}
+      <section className={s.hero} id="midtown-terraces">
+        <div className={s.heroText}>
+          <p className={s.eyebrow}>
+            <span className={s.diamond} aria-hidden />
+            {PROPERTY.eyebrow}
+          </p>
+          <h1 className={s.h1}>{HERO.title}</h1>
+          <a className={s.textLink} href="#private-viewing">
+            {HERO.cta}
+          </a>
+        </div>
+        <div className={s.heroImage}>
+          <Image
+            src={HERO.image}
+            alt={HERO.imageAlt}
+            fill
+            sizes="100vw"
+            preload
+            className={s.heroMedia}
           />
-        </section>
+        </div>
+      </section>
 
-        {/* --- Request a viewing ---------------------------------------
-            Figma 9345:5413: a ruled card holding the copy and form in a
-            582-wide column, with the outlined mark opposite. */}
-        <section id="viewing" className={styles.viewing} aria-labelledby="viewing-heading">
-          <div className={styles.viewingCard}>
-            <div className={styles.viewingInner}>
-              <h2 id="viewing-heading" className={styles.viewingHeading}>
-                Request a Private Viewing
-              </h2>
-              <p className={styles.viewingIntro}>{VIEWING_INTRO}</p>
-
-              <PrivateViewingForm
-                formClassName={styles.form}
-                fieldClassName={styles.field}
-                inputClassName={styles.input}
-                actionsClassName={styles.formActions}
-                statusClassName={styles.formStatus}
-                productPaperHref="/midtown-terraces-product-paper.pdf"
-              />
+      {/* ───────── Availability and price ───────── */}
+      <section className={s.availability} aria-label="Availability and price">
+        <div className={s.availGrid}>
+          <p className={s.remain}>
+            <span className={s.wine}>{HERO.remainHighlight}</span>
+            {HERO.remainRest}
+          </p>
+          <p className={s.availProgress}>{HERO.progressLine}</p>
+          <div className={s.prices}>
+            <div>
+              <p className={s.priceLabel}>Finished</p>
+              <p className={s.priceValue}>{PROPERTY.prices.finishedLong}</p>
             </div>
-
-            {/* Decorative — the mark drawn as outline (9500:4981). */}
-            <Image
-              src="/icons/viewing-mark.svg"
-              alt=""
-              width={416}
-              height={419}
-              aria-hidden
-              className={styles.viewingMark}
-            />
+            <div>
+              <p className={s.priceLabel}>Semi-finished</p>
+              <p className={s.priceValue}>{PROPERTY.prices.semiLong}</p>
+            </div>
           </div>
-        </section>
+          <div className={s.availCta}>
+            <Button href="#private-viewing">Request a Private Viewing</Button>
+          </div>
+        </div>
+      </section>
 
-        <ChecklistSection />
-        <NextProperty name="The Urban Nest" href="/projects/the-urban-nest" />
+      {/* ───────── Construction progress ───────── */}
+      <section className={s.progress} id="construction-progress">
+        <div className={s.progressHeader}>
+          <SectionHeader>{PROGRESS.eyebrow}</SectionHeader>
+        </div>
+        <div className={s.progressIntro}>
+          <h2 className={s.h3}>{PROGRESS.title}</h2>
+          <p className={s.lead}>{PROGRESS.intro}</p>
+        </div>
+        <div className={s.dates}>
+          <p>
+            Projected completion: <strong>{PROPERTY.projectedCompletion}</strong>
+          </p>
+          <p>
+            Handover: <strong>{PROPERTY.handover}</strong>
+          </p>
+        </div>
+        <ProgressAccordion phases={PROGRESS.phases} />
+      </section>
+
+      {/* ───────── The home ───────── */}
+      <section className={s.home} id="the-home">
+        <SectionHeader className={s.homeHeader}>{HOME.eyebrow}</SectionHeader>
+        <div className={s.homeBody}>
+          <div className={s.homeIntro}>
+            <h2 className={s.h3}>{HOME.title}</h2>
+            <p className={s.lead}>{HOME.intro}</p>
+          </div>
+          <table className={s.specs}>
+            <thead>
+              <tr>
+                <th scope="col">{HOME.specHeader[0]}</th>
+                <th scope="col">{HOME.specHeader[1]}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {HOME.specs.map(([k, v]) => (
+                <tr key={k}>
+                  <th scope="row">{k}</th>
+                  <td>{v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* ───────── Floor plans ───────── */}
+      <section className={s.floors} id="floor-plans">
+        <FloorPlans />
+      </section>
+
+      <Gallery
+        photos={galleryPhotos}
+        note={GALLERY_NOTE}
+        desktopPhotos={galleryPhotos}
+      />
+
+      {/* ───────── Location ───────── */}
+      <section className={s.location} id="location">
+        <div className={s.locationHead}>
+          <SectionHeader>{LOCATION.eyebrow}</SectionHeader>
+          <div className={s.locationIntro}>
+            <h2 className={s.h3Loc}>{LOCATION.title}</h2>
+            <p className={s.body}>{LOCATION.intro}</p>
+          </div>
+        </div>
+        <PropertyMapClient lat={PROPERTY.coordinates.lat} lng={PROPERTY.coordinates.lng} label={PROPERTY.eyebrow} />
+        <div className={s.addressRow}>
+          <div className={s.address}>
+            <p className={s.smallLabel}>{LOCATION.addressLabel}</p>
+            <p className={s.addressText}>{PROPERTY.address}</p>
+          </div>
+          <div className={s.nearby}>
+            <p className={s.smallLabel}>{LOCATION.nearbyLabel}</p>
+            <ul>
+              {LOCATION.nearby.map((n) => (
+                <li key={n}>
+                  <Image
+                    className={s.nearbyMark}
+                    src="/midtown/nearby-dot.svg"
+                    alt=""
+                    width={33}
+                    height={25}
+                  />
+                  <span className={s.nearbyDot} aria-hidden />
+                  {n}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────── Build As You Pay ───────── */}
+      <section className={s.pay} id="build-as-you-pay">
+        <div className={s.payTop}>
+          <div className={s.payIntro}>
+            <SectionHeader>{PAYMENT.eyebrow}</SectionHeader>
+            <h2 className={s.h3Pay}>{PAYMENT.title}</h2>
+            <p className={s.lead}>{PAYMENT.intro}</p>
+          </div>
+          <div className={s.priceBox}>
+            <span className={s.priceBoxLabel}>
+              <span className={s.softDiamond} aria-hidden />
+              {PAYMENT.priceLabel}
+            </span>
+            <span className={s.priceBoxValue}>{PAYMENT.priceValue}</span>
+          </div>
+        </div>
+        <table className={s.schedule}>
+          <thead>
+            <tr>
+              <th scope="col">{PAYMENT.tableHeader[0]}</th>
+              <th scope="col" className={s.payCol}>
+                {PAYMENT.tableHeader[1]}
+              </th>
+              <th scope="col" className={s.statusCol}>
+                {PAYMENT.tableHeader[2]}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {PAYMENT.rows.map((r) => (
+              <tr key={r.milestone} className={r.status === "Complete" ? s.done : ""}>
+                <th scope="row">
+                  <span className={s.milestone}>{r.milestone}</span>
+                  <span className={s.paymentMobile}>{r.payment}</span>
+                </th>
+                <td className={s.payCol}>{r.payment}</td>
+                <td className={s.statusCol}>{r.status}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className={s.joining}>
+          <strong>{PAYMENT.joiningLead}</strong>
+          {PAYMENT.joiningRest}
+        </p>
+        <div className={`${s.priceBox} ${s.priceBoxWide}`}>
+          <span className={s.priceBoxLabel}>
+            <span className={s.softDiamond} aria-hidden />
+            {PAYMENT.separateLabel}
+          </span>
+          <span className={s.priceBoxValue}>{PAYMENT.separateValue}</span>
+        </div>
+        <Button href="#private-viewing">Request a Private Viewing</Button>
+      </section>
+
+      {/* ───────── Private viewing ───────── */}
+      <section className={s.viewing} id="private-viewing">
+        <div className={s.viewingBox}>
+          <div className={s.viewingIntro}>
+            <h2 className={s.h3View}>{VIEWING.title}</h2>
+            <p className={s.body}>{VIEWING.intro}</p>
+          </div>
+          <ViewingForm />
+        </div>
+      </section>
+
+      <ChecklistSection />
       </main>
       <Footer />
     </>

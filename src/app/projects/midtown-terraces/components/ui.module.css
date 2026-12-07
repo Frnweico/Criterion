@@ -1,0 +1,74 @@
+.sectionHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #000;
+}
+.light {
+  border-top-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+.diamondSolid {
+  width: 5.892px;
+  height: 5.892px;
+  margin: 0 1.22px;
+  background: currentColor;
+  transform: rotate(45deg);
+  flex: none;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 40px;
+  border: 0;
+  font: inherit;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: normal;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+.primary {
+  background: var(--tmt-sky);
+  color: #000;
+}
+.primary:hover {
+  background: #7fbccd;
+}
+.outlineLight {
+  background: transparent;
+  border: 1px solid var(--tmt-platinum);
+  color: var(--tmt-platinum);
+}
+.outlineLight:hover {
+  background: rgba(252, 251, 255, 0.08);
+}
+.button:focus-visible {
+  outline: 2px solid var(--tmt-carbon);
+  outline-offset: 3px;
+}
+.button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+.diamondOutline {
+  width: 12px;
+  height: 12px;
+  margin: 0 2.49px;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+  flex: none;
+}
+
