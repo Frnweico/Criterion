@@ -20,6 +20,7 @@ export function Button({
   icon = true,
   className = "",
   disabled = false,
+  download = false,
 }: {
   children: ReactNode;
   href?: string;
@@ -28,6 +29,7 @@ export function Button({
   icon?: boolean;
   className?: string;
   disabled?: boolean;
+  download?: boolean;
 }) {
   const cls = `${s.button} ${variant === "outlineLight" ? s.outlineLight : s.primary} ${className}`;
   const inner = (
@@ -37,7 +39,7 @@ export function Button({
     </>
   );
   return href ? (
-    <a className={cls} href={href}>
+    <a className={cls} href={href} download={download || undefined}>
       {inner}
     </a>
   ) : (

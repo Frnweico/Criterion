@@ -115,9 +115,19 @@ export default function ViewingForm({
           </div>
         </fieldset>
       </div>
-      <Button type="submit" className={s.submit} disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending request" : VIEWING.submit}
-      </Button>
+      <div className={s.actions}>
+        <Button type="submit" className={s.submit} disabled={status === "submitting"}>
+          {status === "submitting" ? "Sending request" : VIEWING.submit}
+        </Button>
+        <Button
+          href={VIEWING.productPaperHref}
+          download
+          variant="outlineLight"
+          className={s.download}
+        >
+          {VIEWING.productPaperButton}
+        </Button>
+      </div>
       <p className={s.status} aria-live="polite" data-error={status === "error" || undefined}>
         {status === "success" && "Your request has been received."}
         {status === "error" && "We could not receive your request just now. Please try again."}

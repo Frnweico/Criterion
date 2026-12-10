@@ -115,8 +115,22 @@
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
-.submit {
-  align-self: flex-start;
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+}
+.submit,
+.download {
+  min-height: 60px;
+}
+.download {
+  border-color: var(--tmt-carbon);
+  color: var(--tmt-carbon);
+}
+.download:hover {
+  background: rgba(0, 0, 0, 0.04);
 }
 .status {
   min-height: 1.4em;
@@ -176,7 +190,5 @@
     font-size: 20px;
     letter-spacing: -0.4px;
   }
-  .submit {
-    margin-top: 0;
-  }
+  .actions { gap: 16px; }
 }

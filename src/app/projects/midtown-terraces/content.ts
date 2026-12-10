@@ -19,8 +19,8 @@ export const PROPERTY = {
     semiShort: "₦300 million",
   },
   availability: "2 of 4 homes available",
-  projectedCompletion: "December 2026",
-  handover: "2027",
+  projectedCompletion: "Q4 2026",
+  handover: "After Q4 2026",
 };
 
 export const HERO = {
@@ -178,6 +178,8 @@ export const VIEWING = {
   title: "See The Midtown Terraces for Yourself",
   intro: "See the progress, explore the home and discuss your next step.",
   formTitle: "Request a Private Viewing",
+  productPaperHref: "/midtown-terraces-product-paper.pdf",
+  productPaperButton: "Download Product Paper",
   timingNote: "Your preferred time is subject to confirmation.",
   timelineOptions: ["Ready now", "Within 3 months", "Within 6 months", "Still exploring"],
   submit: "Request a Private Viewing",
