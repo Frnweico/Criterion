@@ -20,15 +20,11 @@ export default function ContactPage() {
 
             <dl className={styles.details}>
               <div className={styles.row}>
-                <dt>Phone number</dt>
-                <dd>
-                  <a href={`tel:${CONTACT.phone}`}>{CONTACT.phone}</a>
-                </dd>
-              </div>
-              <div className={styles.row}>
-                <dt>WhatsApp</dt>
+                <dt>Phone numbers</dt>
                 <dd>
                   <a href={`https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer">+234 805 857 3869</a>
+                  <br />
+                  <a href={`tel:${CONTACT.phone}`}>+234 805 857 3915</a>
                 </dd>
               </div>
               <div className={styles.row}>
