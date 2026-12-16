@@ -61,13 +61,13 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href={`tel:${CONTACT.phone}`} className={styles.link}>
-                  {formatPhone(CONTACT.phone)}
+                <a href={`https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer" className={styles.link}>
+                  {formatPhone(CONTACT.whatsapp)}
                 </a>
               </li>
               <li>
-                <a href={`https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer" className={styles.link}>
-                  WhatsApp: {formatPhone(CONTACT.whatsapp)}
+                <a href={`tel:${CONTACT.phone}`} className={styles.link}>
+                  {formatPhone(CONTACT.phone)}
                 </a>
               </li>
               <li>
