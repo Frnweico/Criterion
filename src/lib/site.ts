@@ -47,6 +47,7 @@ export const SOCIALS: SocialItem[] = [
 export const CONTACT = {
   email: "info@criterionhomesltd.com",
   phone: "+2348058573915",
+  whatsapp: "+2348058573869",
   address: "Machima Plaza, Mambolo Junction, Wuse Zone 2, FCT Abuja",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Machima+Plaza+Mambolo+Junction+Wuse+Zone+2+Abuja",
