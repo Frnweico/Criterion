@@ -26,6 +26,12 @@ export default function ContactPage() {
                 </dd>
               </div>
               <div className={styles.row}>
+                <dt>WhatsApp</dt>
+                <dd>
+                  <a href={`https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer">+234 805 857 3869</a>
+                </dd>
+              </div>
+              <div className={styles.row}>
                 <dt>Email</dt>
                 <dd>
                   <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
