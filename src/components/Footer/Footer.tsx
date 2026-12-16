@@ -66,6 +66,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href={`https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer" className={styles.link}>
+                  WhatsApp: {formatPhone(CONTACT.whatsapp)}
+                </a>
+              </li>
+              <li>
                 <a
                   href={CONTACT.mapsUrl}
                   target="_blank"
