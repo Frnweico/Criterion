@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { CONTACT } from "@/lib/site";
 import styles from "./WhatsAppWidget.module.css";
 
-const WHATSAPP_NUMBER = CONTACT.phone.replace(/\D/g, "");
+const WHATSAPP_NUMBER = CONTACT.whatsapp.replace(/\D/g, "");
 const MESSAGE = "Hello Criterion Homes, I would like to make an enquiry.";
 
 /** A direct, site-wide contact route that respects the ad-only Approach page. */
